@@ -1,0 +1,8 @@
+{
+  "description": "A miniature 3D room where Muse's character lives with a puppy and a cat, reacting to whether Muse is working on a task.",
+  "entry": "client/dist/index.html",
+  "name": "Muse Room",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "muse-room"
+}

@@ -1,0 +1,10 @@
+node_modules/
+.bun-cache/
+dist/
+.space-build/
+.generated/
+*.tsbuildinfo*
+app.db
+.env*
+CLAUDE.md
+.claude/
