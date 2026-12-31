@@ -2,6 +2,57 @@
 
 **使うには、Muse の Space（TypeScript）が必要です。** くわしくは「[動く環境](#動く環境)」を見てください。
 
+<p align="center"><b>Muse の中に、小さな3Dの部屋を。</b></p>
+
+<p align="center">
+<a href="docs/img/hero-room.webp"><img src="docs/img/hero-room.webp" alt="Muse Room の昼の部屋。Jolly と子犬と猫がいる" width="100%"></a>
+</p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="docs/img/room-all.webp"><img src="docs/img/room-all.webp" alt="3階建ての部屋の全体。各階の家具が見える" width="100%"></a><br>
+<b>3階建ての部屋</b><br>Muse のキャラクター Jolly が、子犬と猫と暮らしています。
+</td>
+<td width="50%" valign="top">
+<a href="docs/img/room-panel.webp"><img src="docs/img/room-panel.webp" alt="操作の枠を出した部屋の画面。上に時計、右下に階や場所を選ぶボタンがある" width="100%"></a><br>
+<b>操作</b><br>ドラッグで回転、ホイールやピンチで拡大。階や場所、時刻を選んで眺められます。
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="docs/img/room-evening.webp"><img src="docs/img/room-evening.webp" alt="夕方の部屋。部屋全体が夕日の色で、Jolly がソファで本を読んでいる" width="100%"></a><br>
+<b>夕方</b><br>窓の外と部屋の明かりは、見ている人の端末の時刻に合わせて変わります。
+</td>
+<td width="50%" valign="top">
+<a href="docs/img/room-night.webp"><img src="docs/img/room-night.webp" alt="夜の部屋。窓の外に月が出て、ランプがついている" width="100%"></a><br>
+<b>夜</b><br>窓の外に月が出て、ランプがつきます。
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="docs/img/life-dog.webp"><img src="docs/img/life-dog.webp" alt="子犬と遊ぶ Jolly。そばに猫がいる" width="100%"></a><br>
+<b>子犬と遊ぶ</b>
+</td>
+<td width="50%" valign="top">
+<a href="docs/img/life-cook.webp"><img src="docs/img/life-cook.webp" alt="台所で料理をする Jolly" width="100%"></a><br>
+<b>料理</b>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="docs/img/life-read.webp"><img src="docs/img/life-read.webp" alt="ソファに座って本を読む Jolly" width="100%"></a><br>
+<b>本を読む</b>
+</td>
+<td width="50%" valign="top">
+<a href="docs/img/together-room-work.webp"><img src="docs/img/together-room-work.webp" alt="作業中の Muse Room。Jolly が机に向かい、上に作業中の表示がある" width="100%"></a><br>
+<b>作業中</b><br>作業の合図が届くと、机に向かって仕事を始めます。
+</td>
+</tr>
+</table>
+
+<sub>画像は、Muse の代わりの部品を使って手元で動かした画面です。Jolly の権利は Meta にあり、MIT の対象外です。画像を押すと大きく見られます。`docs/img/` は説明用で、Space の組み立てには要りません。</sub>
+
 ## これは何か
 
 Muse のキャラクターが子犬・猫と暮らす、小さな 3D の部屋です。Muse が作業中かどうかに反応します（`task_start` / `task_end`。`server/src/actions.ts`）。
